@@ -1,0 +1,13 @@
+name: "HumanPen"
+description: "Document-level AI humanizer that rewrites whole DOCX and PPTX files in place, in the document's original language across 35 languages including Arabic, keeping formatting, tables and citations."
+source_url: "https://humanpen.net/"
+category: "Paraphrasing"
+tags:
+  - "ai-powered"
+  - "humanizer"
+  - "rewriting"
+  - "multilingual"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/humanpen.net.ico"
+markdown: "## Links\n\n- Website: <https://humanpen.net/>\n"
+updated_at: "2026-12-08 23:55"
