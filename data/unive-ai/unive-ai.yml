@@ -1,0 +1,10 @@
+name: "Unive AI"
+description: "AI admissions tutor for US college applicants. Grades application essays against their prompt, helps brainstorm and revise them, and flags passages that read as AI-written; it also matches colleges and scholarships."
+source_url: "https://unive.ai/"
+category: "Writing Assistants"
+tags:
+  - "ai-powered"
+  - "academic"
+icon_url: "https://icons.duckduckgo.com/ip3/unive.ai.ico"
+markdown: "## Links\n\n- Website: <https://unive.ai/>\n"
+updated_at: "2026-12-10 08:12"
