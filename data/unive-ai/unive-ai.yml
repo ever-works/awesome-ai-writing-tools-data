@@ -1,5 +1,5 @@
 name: "Unive AI"
-description: "AI admissions tutor for US college applicants that reviews the whole application, grades essays, estimates admission chances and finds scholarships."
+description: "AI admissions tutor for US college applicants. Grades application essays against their prompt, helps brainstorm and revise them, and flags passages that read as AI-written; it also matches colleges and scholarships."
 source_url: "https://unive.ai/"
 category: "Writing Assistants"
 tags:
