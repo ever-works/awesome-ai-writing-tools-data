@@ -1,35 +1,12 @@
-name: AI Humanizer Online
-description: AI Humanizer Online rewrites short drafts with tone and strength controls, side-by-side review,
-  copying and TXT download. Paid access requires sign-in and credits, with one credit per rewrite. Users
-  should check facts, names and numbers against the original.
-source_url: https://aihumanizeronline.com/ai-humanizer
-category: Paraphrasing
+name: "AI Humanizer Online"
+description: "AI humanizer that rewrites short drafts with tone and rewrite-strength controls, a side-by-side comparison with the original and TXT download. Rewrites need an account and paid credits, one credit each."
+source_url: "https://aihumanizeronline.com/"
+category: "Paraphrasing"
 tags:
-- ai-powered
-- paid
-- rewriting
-- humanizer
-markdown: '## Workflow
-
-
-  Paste a short draft, choose a tone and rewrite strength, then compare the result with the original before
-  copying or downloading TXT. Review facts, names, dates and numbers yourself.
-
-
-  ## Pricing and limits
-
-
-  Paid. Generation requires an account and available credits; each rewrite uses one credit. Monthly, yearly
-  and top-up options are offered. Public before/after examples are illustrative, not an independent writing-quality
-  test or a detector-evasion guarantee.
-
-
-  ## Links
-
-
-  - Writing tool: <https://aihumanizeronline.com/ai-humanizer>
-
-  - Pricing: <https://aihumanizeronline.com/pricing>
-
-  '
-updated_at: 2026-12-10 10:05
+  - "ai-powered"
+  - "humanizer"
+  - "rewriting"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/aihumanizeronline.com.ico"
+markdown: "## Workflow\n\nPaste a short draft, choose a tone and rewrite strength, then compare the result with the original before copying or downloading TXT. Review facts, names, dates and numbers yourself.\n\n## Pricing and limits\n\nPaid. Generation requires an account and available credits; each rewrite uses one credit. Monthly, yearly and top-up options are offered. Public before/after examples are illustrative, not an independent writing-quality test or a detector-evasion guarantee.\n\n## Links\n\n- Writing tool: <https://aihumanizeronline.com/ai-humanizer>\n- Pricing: <https://aihumanizeronline.com/pricing>\n"
+updated_at: "2026-12-11 09:25"
