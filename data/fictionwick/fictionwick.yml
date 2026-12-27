@@ -1,0 +1,12 @@
+name: "Fictionwick"
+description: "Fictionwick is a workspace for writing Chinese short fiction with AI. Writers draft a story, compare suggested changes with the original line by line and restore earlier versions."
+source_url: "https://fictionwick.com/"
+category: "Open-Source & Local"
+tags:
+  - "open-source"
+  - "fiction"
+  - "local"
+featured: false
+icon_url: "https://icons.duckduckgo.com/ip3/fictionwick.com.ico"
+markdown: "## Overview\n\nFictionwick helps writers of Chinese short stories draft scenes and revise selected passages. Each AI suggestion is shown next to the original, and the writer decides what to keep. Stories export as TXT or Markdown. The interface is in Chinese, and the project calls itself a developer preview.\n\n## Pricing\n\nThe community edition is open source and runs on your own computer. It needs a model API key, and the model provider may charge for usage. Prompts and manuscript text are sent to that provider.\n\n## Links\n\n- Website: <https://fictionwick.com/>\n- Repository: <https://github.com/liaowu-alex/talewick-community>\n\nLicense: AGPL-3.0-only for the original code.\n"
+updated_at: "2026-12-27 08:16"
